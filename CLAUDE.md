@@ -21,4 +21,6 @@ There is no deploy script: `deploy.ts` runs as the build's last step and is a no
 
 ## Conventions
 
+Read [docs/adr/](docs/adr/) before proposing architectural changes. Follow the existing records for new decisions, taking the next four-digit number and linking replacements both ways.
+
 Copied from `obsidian-plugin-template`; its CLAUDE.md explains version identity, the test preload, and the Biome/`bun fmt` split. `main.js` is gitignored build output: the vault gets it from the build, and a release attaches a fresh one. Releases go through the `release-gate` and `release-ship` skills; tags are bare semver.

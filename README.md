@@ -18,6 +18,8 @@ Three ways in:
 - **Folder menu:** "Rename from title" renames every note in the folder and its subfolders, then shows a count; skipped notes are listed in the console.
 - **CLI:** `obsidian renamer:rename path="Drafts/Note.md"` prints one line: `renamed: <from> → <to>`, `unchanged: <path>`, `skipped: <path>: <reason>`, or `error: <path>: <message>`.
 
+See the [architectural decisions](docs/adr/) for why Renamer works this way.
+
 ## Install
 
 `bun install`, then put `OBSIDIAN_DEPLOY_DEST=<vault>/.obsidian/plugins/renamer` in `.env.local` and run `bun run build`. The build checks, bundles, and copies `main.js` and `manifest.json` there.
